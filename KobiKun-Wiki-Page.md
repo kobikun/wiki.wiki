@@ -1,6 +1,6 @@
-# KobiKun Wiki Page
+This Page is KobiKun's personal wiki page.
 
-* [[KobiKun's 30day Challenge]]
+*  [[KobiKun's 30day Challenge]]
 
 
 
