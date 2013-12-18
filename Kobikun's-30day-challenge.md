@@ -1,22 +1,6 @@
-시작하기 
+Before Start to something. 
 ==
 
-* 언제나 시작은 어려운 법이다.
-* 하지만 그 시작후에는 보람이라는 것을 느낀다.
-* 그것이 시작하기 이다.
-
-두번째 시작하기
---
-
-| 하루 | 이틀 |\
-| 3일 | 4일 |
-> 어허 
-> 그런것이지
-
-* 하나
- * 둘
-   * 셋
-
-
-헤더
-***
+* Start is difficult thing whenever.
+* but, After the starting, We can feel it's better to start that.
+* That is starting.
