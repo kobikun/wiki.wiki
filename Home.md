@@ -1,5 +1,7 @@
 kobikun's wiki-wiki
 
+[[Pick Links]]
+==============
 Readable
 ========
 
