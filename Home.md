@@ -1,4 +1,4 @@
-Welcome to the wiki wiki!
+kobikun's wiki-wiki
 
 Readable
 ========
