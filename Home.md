@@ -10,6 +10,9 @@ Pick Links
 * [Don't learn to code. Learn to think.](https://medium.com/@cookatrice/dont-learn-to-code-learn-to-think-de4c2c774bc4)
 
 
+### English
+* [미국인이 가장 많이 쓰는 영어문장 500](http://blog.naver.com/kis4323/220045309738)
+
 Study
 =====
 
