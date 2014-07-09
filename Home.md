@@ -17,7 +17,7 @@ Study
 =====
 
 * [[방어적 Bash 프로그래밍]]
-
+* [[GNU Parallel 사용하기]]
 SMT
 ===
 [[SMT #1]]
