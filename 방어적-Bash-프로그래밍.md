@@ -201,3 +201,230 @@ main() {
     && do_something...
 main
 ```
+
+##  각 라인에 한가지만..
+* "\"을 이용해서 브레이크 표현을 합니다.
+* 예)
+```bash
+temporary_files() {
+  local dir=$1
+  ls $dir | grep pid | grep -v daemon
+}
+```
+* 좀더 깨끗하게 작성할수 있습니다.
+```bash
+temporary_files() {
+  local dir=$1
+  ls $dir \
+    | grep pid \
+    | grep -v daemon
+}
+```
+* 들어쓰기한 라인의 시작점에 심볼
+* 끝부분에 심볼의 나쁜예
+```bash
+temporary_files() {
+  local dir=$1
+  ls $dir \ |
+      grep pid \ |
+      grep -v daemon
+}
+```
+* 라인과 연결되는 것들을 깨끗하게 볼 수 있는 좋은 예
+```bash
+print_dir_if_not_empty() {
+    local dir=$1
+
+    is_empty $dir \
+        && echo "dir is empty" \
+        || echo "dir=$dir"
+}
+```
+
+## usage 출력하기
+* 이렇게는 하지 말자
+```bash
+echo "this prog does:..."
+echo "flags:"
+echo "-h print help"
+```
+* 함수를 이용하자
+```bash
+usage() {
+  echo "this prog does:..."
+  echo "flags:"
+  echo "-h print help"
+}
+```
+* echo 가 매 라인별로 반복된다. 여기 문서를 참고하면
+```bash
+usage() {
+  cat <<- EOF
+      usage: $PROGNAME options
+    
+    Program deletes files from filesystems to release space. 
+    It gets config file that define fileystem paths to work on, and whitelist rules to 
+    keep certain files.
+
+    OPTIONS:
+       -c --config              configuration file containing the rules. use --help-config to see the syntax.
+       -n --pretend             do not really delete, just how what you are going to do.
+       -t --test                run unit test to check the program
+       -v --verbose             Verbose. You can specify more then one -v to have more verbose
+       -x --debug               debug
+       -h --help                show this help
+          --help-config         configuration help
+
+    
+    Examples:
+       Run all tests:
+       $PROGNAME --test all
+
+       Run specific test:
+       $PROGNAME --test test_string.sh
+
+       Run:
+       $PROGNAME --config /path/to/config/$PROGNAME.conf
+
+       Just show what you are going to do:
+       $PROGNAME -vn -c /path/to/config/$PROGNAME.conf
+    EOF
+}
+```
+* 각 라인의 시작에는 실제 tab '\t'을 사용해야한다.
+* 여러분이 사용하는 tab이 4 space라면 아래명령어를 이용해서 tab으로 변경할수 있다.
+```bash
+:s/^    /\t/
+```
+
+## Command Line Arguments
+* 위에 usage함수를 보통하는 예제가 여기 있다.
+* 이코드는 [Kirk’s blog post - bash shell script to use getopts with gnu style long
+positional parameters](http://kirk.webfinish.com/2009/10/bash-shell-script-to-use-getopts-with-gnu-style-long-positional-parameters/) 에서 이 코드를 얻었다.
+```bash
+cmdline() {
+    # got this idea from here:
+    # http://kirk.webfinish.com/2009/10/bash-shell-script-to-use-getopts-with-gnu-style-long-positional-parameters/
+    local arg=
+    for arg
+    do
+        local delim=""
+        case "$arg" in
+            #translate --gnu-long-options to -g (short options)
+            --config)         args="${args}-c ";;
+            --pretend)        args="${args}-n ";;
+            --test)           args="${args}-t ";;
+            --help-config)    usage_config && exit 0;;
+            --help)           args="${args}-h ";;
+            --verbose)        args="${args}-v ";;
+            --debug)          args="${args}-x ";;
+            #pass through anything else
+            *) [[ "${arg:0:1}" == "-" ]] || delim="\""
+                args="${args}${delim}${arg}${delim} ";;
+        esac
+    done
+
+    #Reset the positional parameters to the short options
+    eval set -- $args
+
+    while getopts "nvhxt:c:" OPTION
+    do
+         case $OPTION in
+         v)
+             readonly VERBOSE=1
+             ;;
+         h)
+             usage
+             exit 0
+             ;;
+         x)
+             readonly DEBUG='-x'
+             set -x
+             ;;
+         t)
+             RUN_TESTS=$OPTARG
+             verbose VINFO "Running tests"
+             ;;
+         c)
+             readonly CONFIG_FILE=$OPTARG
+             ;;
+         n)
+             readonly PRETEND=1
+             ;;
+        esac
+    done
+
+    if [[ $recursive_testing || -z $RUN_TESTS ]]; then
+        [[ ! -f $CONFIG_FILE ]] \
+            && eexit "You must provide --config file"
+    fi
+    return 0
+}
+```
+* 이것을 사용하고 싶다면 불변(immutable) ARGS 변수를 이용한다.
+```bash
+main() {
+  cmdline $ARGS
+}
+main
+
+## Unit Testing
+* 고수준프로그래밍언어에서 매우 중요하다.
+* 유닛테스트를 위해서 [shunit2](http://code.google.com/p/shunit2/)을 이용한다.
+```bash
+test_config_line_paths() {
+    local s='partition cpm-all, 80-90,'
+
+    returns "/a" "config_line_paths '$s /a, '"
+    returns "/a /b/c" "config_line_paths '$s /a:/b/c, '"
+    returns "/a /b /c" "config_line_paths '$s   /a  :    /b : /c, '"
+}
+
+config_line_paths() {
+    local partition_line="$@"
+
+    echo $partition_line \
+        | csv_column 3 \
+        | delete_spaces \
+        | column 1 \
+        | colons_to_spaces
+}
+
+source /usr/bin/shunit2
+```
+* 여기 df명령어를 이용한 다른 예제가 있다.
+```bash
+DF=df
+
+mock_df_with_eols() {
+    cat <<- EOF
+    Filesystem           1K-blocks      Used Available Use% Mounted on
+    /very/long/device/path
+                         124628916  23063572 100299192  19% /
+    EOF
+}
+
+test_disk_size() {
+    returns 1000 "disk_size /dev/sda1"
+
+    DF=mock_df_with_eols
+    returns 124628916 "disk_size /very/long/device/path"
+}
+
+df_column() {
+    local disk_device=$1
+    local column=$2
+
+    $DF $disk_device \
+        | grep -v 'Use%' \
+        | tr '\n' ' ' \
+        | awk "{print \$$column}"
+}
+
+disk_size() {
+    local disk_device=$1
+
+    df_column $disk_device 2
+}
+```
+* 이 테스트에서 DF 를 readonly로 선언하지 않은 것은 "shunit2"가 전역 변수에서 변경되는 것을 허락하지 때문이다.(???)
