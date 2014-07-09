@@ -1,14 +1,14 @@
 # 방어적 BASH 프로그래밍
 * 본 문서는 [Defensive BASH programming](http://www.kfirlavi.com/blog/2012/11/14/defensive-bash-programming/)를 번역한 문서입니다.
 * 발번역입니다. 수정사항이 발견되면 알려주세요.
-## Immutable global vriables
+## Immutable global variables
 * 글로벌은 최소화하게 유지하도록 노력한다.
 * 대문자 네이밍(UPPER_CASE)
 * readonly 선언
 * 모호한 $1, $2,.. 들을 글로벌로 대체하여 사용한다.
 * 프로그램에서 항상 글로벌을 사용한다
 ```bash
-readonly PROGRAM=$(basenmae $0)
+readonly PROGRAM=$(basename $0)
 readonly PROGDIR=$(readlink -m $(dirname $0))
 readonly ARGS="$@"
 ```
@@ -126,7 +126,7 @@ temporary_files() {
 * 함수이름과 전달인자의 출력은 아래와 같다.
 ```bash
 temporary_files() {
-  echo $FUNCnAME $@
+  echo $FUNCNAME $@
   local dir=$1
   
   ls $dir \
@@ -428,3 +428,4 @@ disk_size() {
 }
 ```
 * 이 테스트에서 DF 를 readonly로 선언하지 않은 것은 "shunit2"가 전역 변수에서 변경되는 것을 허락하지 때문이다.(???)
+* 
