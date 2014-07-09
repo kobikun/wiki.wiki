@@ -16,7 +16,7 @@ Pick Links
 Study
 =====
 
-
+* [[방어적 Bash 프로그래밍]]
 SMT
 ===
 [[SMT #1]]
