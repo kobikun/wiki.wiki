@@ -119,7 +119,85 @@ temporary_files() {
   set -x 
   ls $dir \
     | grep pid \
-    | grep -v deamon 
+    | grep -v daemon 
   set +x
 }
+```
+* 함수이름과 전달인자의 출력은 아래와 같다.
+```bash
+temporary_files() {
+  echo $FUNCnAME $@
+  local dir=$1
+  
+  ls $dir \
+    | grep pid \
+    | grep -v daemon 
+}
+```
+* 함수 호출 
+```bash
+temporary_files /tmp
+```
+* 다음과 함께 표출출력을 한다
+```bash
+temporary_files /tmp
+```
+
+## 코드 명확성(Code Clarity)
+* 이 코드는 어떤가요?
+```bash
+main() {
+  local dir=/tmp
+
+  [[ -z dir ]] \
+    && do_something...
+
+  [[ -n dir ]] \
+    && do_something...
+
+  [[ -f dir ]] \
+    && do_something...
+
+  [[ -d dir ]] \
+    && do_something...
+main
+```
+
+* 여러분의 코드로 말해보자(Let your code speak)
+```bash
+is_empty() {
+	local var=$1
+	[[ -z $var ]]
+}
+
+is_not_empty() {
+	local var=$1
+	[[ -n $var ]]
+}
+
+is_file() {
+	local file=$1
+	[[ -f $file ]]
+}
+
+is_dir() {
+	local dir=$1
+	[[ -d $dir ]]
+}
+
+main() {
+  local dir=/tmp
+
+  is_empty $dir \
+    && do_something...
+
+  is_not_empty $dir \
+    && do_something...
+
+  is_file $dir \
+    && do_something...
+
+  is_dir $dir \
+    && do_something...
+main
 ```
