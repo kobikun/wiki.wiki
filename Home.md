@@ -22,3 +22,5 @@ Study
 SMT
 ===
 [[SMT #1]]
+
+* [CMU MT Lecture](http://demo.clab.cs.cmu.edu/sp2013-11731/#syllabus)
