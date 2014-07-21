@@ -8,6 +8,7 @@ Pick Links
 
 ### Readable
 * [Don't learn to code. Learn to think.](https://medium.com/@cookatrice/dont-learn-to-code-learn-to-think-de4c2c774bc4)
+* [C++ 최적화.(pdf)](http://www.agner.org/optimize/optimizing_cpp.pdf)
 
 
 ### English
