@@ -10,10 +10,12 @@ Pick Links
 * [Don't learn to code. Learn to think.](https://medium.com/@cookatrice/dont-learn-to-code-learn-to-think-de4c2c774bc4)
 * [C++ 최적화.(pdf)](http://www.agner.org/optimize/optimizing_cpp.pdf)
 * [민원서류 pdf로 만들기](http://pyrasis.com/private/2014/07/04/printing-document-to-pdf)
+* [우리나라 개발자들이 스타트업에 가지 않으려는 이유](http://insanehong.kr/post/fuck-that-statup/)
 
 ### English
 * [미국인이 가장 많이 쓰는 영어문장 500](http://blog.naver.com/kis4323/220045309738)
 * [미국인의 일상유형 회화패턴 100](http://m.blog.naver.com/kis4323/220061259477)
+
 Study
 =====
 
