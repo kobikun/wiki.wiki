@@ -9,7 +9,7 @@ Pick Links
 ### Readable
 * [Don't learn to code. Learn to think.](https://medium.com/@cookatrice/dont-learn-to-code-learn-to-think-de4c2c774bc4)
 * [C++ 최적화.(pdf)](http://www.agner.org/optimize/optimizing_cpp.pdf)
-
+* [민원서류 pdf로 만들기](http://pyrasis.com/private/2014/07/04/printing-document-to-pdf)
 
 ### English
 * [미국인이 가장 많이 쓰는 영어문장 500](http://blog.naver.com/kis4323/220045309738)
