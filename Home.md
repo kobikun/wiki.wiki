@@ -15,7 +15,7 @@ Pick Links
 ### English
 * [미국인이 가장 많이 쓰는 영어문장 500](http://blog.naver.com/kis4323/220045309738)
 * [미국인의 일상유형 회화패턴 100](http://m.blog.naver.com/kis4323/220061259477)
-
+* [[영문 이메일 쓰기]]
 Study
 =====
 
