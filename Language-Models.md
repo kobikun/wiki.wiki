@@ -61,12 +61,48 @@ P("its water is so transparent")=
 
 ### 이런 확률을 예측하려면(계산)
 * 단지 카운트하고 나누면 되는 것인가?
-
 ```
 P(the|its water is so transparent that)=
 Count(its water is so transparent that the) / Count( its water is so transparent that)
 ```
 
+
 * 안되요!!! 
 * 데이터가 충분하지 못함
-* 
+
+### Markov Assumption
+단순화한 추정
+
+```
+P(the|its water is so transparent that) =~ P(the|that)
+```
+
+또는
+
+```
+P(the|its water is so transparent that) =~ P(the | transparent that)
+```
+
+* 즉
+![markov_assumption](https://chart.googleapis.com/chart?cht=tx&chl=P(w_1,w_2,..,w_n)\approx%20\prod%20_{i}^{}{P(w_i|w_{i-k}...w_{i-1})})
+
+* 다른말로하자면, 각 항목의 곱으로 근사할수 있음
+
+!{ma_02](https://chart.googleapis.com/chart?cht=tx&chl=P(w_i|w_1w_2...w_{i-1})\approx%20P(w_i|w_{i-k}...w_{i-1}))
+
+
+### Unigram Model
+
+![ma_unigram](https://chart.googleapis.com/chart?cht=tx&chl=P(w_{%201%20},w_{%202%20},..,w_{%20n%20})\approx%20\prod%20_{%20i%20}^{%20}{%20P(w_i)})
+
+
+### Bigram Model
+* 이전 단어에 대한 조건부 확률
+
+![ma_bigram](https://chart.googleapis.com/chart?cht=tx&chl=P(w_{%20i%20}|w_{1},w_{2}..,w_{%20i-1%20})\approx%20\prod%20_{%20i%20}^{%20}{%20P(w_i|w_{i-1})})
+
+
+
+
+
+
