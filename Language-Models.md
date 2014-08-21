@@ -183,4 +183,78 @@ P(<s> I want english food </s>) =
 
 ## 평가와 혼잡도
 * Evaluation and Perplexity
+* 우리들의 언어모델은 좋은문장보다 나쁜문장을 선호하나?
+  * "실제" 또는 "빈번하게 관쵤되는" 문장에 대해서 높은 확률
+  * "비문법적인" 또는 "드문하게 관촬되는" 문장보다?
+* 학습 집합에 대해서 우리 모델의 파라미터를 학습한다.
+* 우리가 보지 못한 데이터(unseen data)에 대한 모델의 성능을 테스트한다.
+  * **test set** 은 train set와는 구별되는 unseen dataset이다.
+  * **evaluation metric**은 우리가 만든 모델이 테스트셋에서 얼마나 잘 동작하는지를 알려준다.
+  
+  
+## N-gram 모델의 외적인 평가(extrinsic evaluation)
+* 모델 A, B를 비교하기 위한 최고 평가는
+  * 각 모델을 작업에 투입한다.
+```text
+오타 교정, 음성 인식, 기계 번역 
+```
+  * 작업을 실행하고, A,B에 대한 정확도를 얻는다.
+```
+얼마나 오타가 적절하게 교정되었는가?
+얼만나 단어가 적절하게 번역되었는가
+```
+  * A, B의 적확도를 비교하라
 
+## N-gram모델의 외부 평가의 어려움
+* 외부 평가
+  * 시간이 걸림 : 몇일 몇주가 걸릴수 있음
+* 그래서!
+  * 내부 평가를 해야함 : perplexity(혼잡도)
+  * 나쁜 근사치
+```text
+테스트 데이터가 학습데이터처럼 보이지 않다면,
+그래서,  **일반적으로 오직 '파일럿 실험'에서 유용하다**
+```
+* 그래도 생각하기엔 도움이 됨
+
+## Perplexity의 직관
+* Shannon Game
+  * 우리는 다음 단어을 얼마나 잘 예측할수 있나?
+```text
+I always order pizza with ceese and ___
+The 33rd President of the US was ___
+I saw a ___
+--------------------------------------
+mushrooms 0.1
+pepperoni 0.1
+anchovies 0.01
+...
+fried rice 0.0001
+...
+and 1e-100
+```
+  * Unigram은 이런 경우엔 끔찍하다(왜?)
+* 텍스트에서의 좋은 모델은?
+  * 실제 나타나는 단어에 대해 높은 확률이 할당될수 있는 모델
+
+## Perplexity
+* 최고의 언어모델은 'unseen' 테스트 셋에 대해서 최고로 예측을 잘하는 모델이다.
+  * P(sentence) : highest
+* Perplexity : 단어들 수에 의해 정규화 된, 테스트 셋의 역확률이다.
+
+![perplexity](http://www.sciweavers.org/upload/Tex2Img_1408622369/render.png)
+
+Chain rule 
+
+![perplexity_chain_rule](http://www.sciweavers.org/upload/Tex2Img_1408622572/render.png)
+
+For bigram
+![perplexity_bigram](http://www.sciweavers.org/upload/Tex2Img_1408622634/render.png)
+
+* **최소화하는 혼잡도(Perplexity)는 확률을 최대화하는 것과 같다. **
+
+
+
+  
+
+  
