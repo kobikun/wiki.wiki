@@ -59,3 +59,14 @@ P("its water is so transparent")=
   * P(so|its water is) * P(transparent|its water is so)
 ```
 
+### 이런 확률을 예측하려면(계산)
+* 단지 카운트하고 나누면 되는 것인가?
+
+```
+P(the|its water is so transparent that)=
+Count(its water is so transparent that the) / Count( its water is so transparent that)
+```
+
+* 안되요!!! 
+* 데이터가 충분하지 못함
+* 
