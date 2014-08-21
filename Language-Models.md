@@ -30,8 +30,7 @@ P(I saw a van) >> P(eyes awe of an)
 
 * Language Model 
 
-![langauge_mode](https://chart.googleapis.com/chart?cht=tx&chl=P(W)\quad%20\quad%20or\quad%20\
-quad%20P(w_{%20n%20}|w_{%201%20},w_{%202%20},...,w_{%20n-1%20}))
+![langauge_mode](https://chart.googleapis.com/chart?cht=tx&chl=P(W)%20%20or%20%20P(w_{%20n%20}|w_{%201%20},w_{%202%20},...,w_{%20n-1%20}))
 
 ### P(W) 계산하는 방법
 * joint probability
