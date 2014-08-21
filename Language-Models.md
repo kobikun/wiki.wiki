@@ -93,16 +93,94 @@ P(the|its water is so transparent that) =~ P(the | transparent that)
 
 ### Unigram Model
 
-![ma_unigram](https://chart.googleapis.com/chart?cht=tx&chl=P(w_{%201%20},w_{%202%20},..,w_{%20n%20})\approx%20\prod%20_{%20i%20}^{%20}{%20P(w_i)})
+![ma_unigram](http://www.sciweavers.org/upload/Tex2Img_1408613384/render.png)
 
 
 ### Bigram Model
 * 이전 단어에 대한 조건부 확률
 
-![ma_bigram](https://chart.googleapis.com/chart?cht=tx&chl=P(w_{%20i%20}|w_{1},w_{2}..,w_{%20i-1%20})\approx%20\prod%20_{%20i%20}^{%20}{%20P(w_i|w_{i-1})})
+![ma_bigram](http://www.sciweavers.org/upload/Tex2Img_1408613356/render.png)
 
 
 
+### bigram 확률
+* 최대 우도 추정 (Maximum Likelihood Estimate)
 
+![bigram_001](http://www.sciweavers.org/upload/Tex2Img_1408613453/render.png)
 
+![bigram_002](http://www.sciweavers.org/upload/Tex2Img_1408613484/render.png)
+
+### 예제
+```text
+<s>I am sam</s>
+<s>Sam I am</s>
+<s>I do not like green eggs and ham</s>
+```
+![bigram_002](http://www.sciweavers.org/upload/Tex2Img_1408613484/render.png)
+```text
+P(I|</s>) = 2/3 = 0.67
+P(Sam|<s>) = 1/3 = 0.33
+P(am|I) = 2/3 = 0.67
+P(</s>|Sam) = 1/2 = 0.5
+P(Sam|am) = 1/2 = 0.5
+P(do|I) = 1/3 = 0.33
+```
+
+### More 예제 : 버클리 레스토랑 프로젝트 문장
+```text
+can you tell me about any good cantonese restaurants close by 
+mid priced thai food is what i’m looking for 
+tell me about chez panisse
+can you give me a lis*ng of the kinds of food that are available 
+i’m looking for a good place to eat breakfast 
+when is caffe venezia open during the day
+...
+```
+
+* unigram
+```text
+i 2533
+want 927
+to 2417
+eat 746
+chinese 158
+food 1093
+lunch 341
+spend 278
+```
+
+* 문장의 바이그램 확률
+```text
+P(<s> I want english food </s>) =
+```
+```text
+P(english|want) = 0.0011
+P(chinese|want) = 0.0065
+P(to|want) = 0.66
+P(eat|to) = 0.28
+P(food|to) = 0
+P(want| spend) = 0
+P(I|<s>) = 0.25
+```
+```text
+P(<s> I want english food </s>) =
+  P(I|<s>)
+  * P(want|I)
+  * P(english|want)
+  * P(food | english)
+  * P(</s> | food)
+  = .... = 0.000031
+```
+### 실제 이슈
+* log space
+ * underflow방지
+ * 곱셈보다는 덧셈이 빠름
+ 
+![ma_log](http://www.sciweavers.org/upload/Tex2Img_1408614277/render.png)
+
+### Toolkits
+* SRILM (http://www.speech.sri.com/projects/srilm/)
+
+## 평가와 혼잡도
+* Evaluation and Perplexity
 
