@@ -38,3 +38,24 @@ P(I saw a van) >> P(eyes awe of an)
 P(its, water, is, so , transparent, that)
 
 * Chain Rule Probability
+
+### Chain Rule
+* 조건부 확률에 대한 것.
+* 일반적으로
+```
+P(A,B,C,D) = P(A)P(B|A)P(C|A,B)P(D|A,B,C)
+```
+* 체인 룰 
+
+![chain_rule_genera](https://chart.googleapis.com/chart?cht=tx&chl=P(x_1,x_2,x_3,...,x_n)=P(x_1)P(x_2|x_1)P(x_3|x_1,x_2)..P(x_n|x_1,...,x_{n-1}))
+
+* 문장에서 단어의 결합확률을 계산하는 체인룰
+
+![chain_rule_sentence](https://chart.googleapis.com/chart?cht=tx&chl=P(w_{%201%20},w_{%202%20},..,w_{%20n%20})=\prod_{%20i%20}^{}{P(w_i|w_1w_2...w_{i-1})})
+
+```text
+P("its water is so transparent")=
+  P(its)*P(water|its)*P(is|its water) 
+  * P(so|its water is) * P(transparent|its water is so)
+```
+
