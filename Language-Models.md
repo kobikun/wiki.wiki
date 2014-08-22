@@ -284,4 +284,41 @@ Bigram : Perplexity = 170
 Trigram : Perplexity = 109
 ```
 
+
+# Smoothing
+## 스무싱에 직관
+* sparse statistics
+```text
+P(w|denied the)
+3 allegations
+2 reports
+1 claims
+1 request
+7 total
+```
+* generalized better
+```text
+P(w|denied the)
+2.5 allegations
+1.5 reports
+0.5 clains
+0.5 request
+2 other
+7 total
+```
+## Add-one estimation
+* Laplace smoothing 이라고함
+* +1을 취함
+* 단지 모든 수에 +1을 함
+* MLE ![mle](http://www.sciweavers.org/upload/Tex2Img_1408676934/render.png)
+```latex
+P_{MLE}=(w_i|w_{i-1})=\frac{c(w_{i-1},w_i)}{c(w_{i-1})}} 
+```
+* Add-1 ![mle_add1](http://www.sciweavers.org/upload/Tex2Img_1408676992/render.png)
+```latex
+P_{Add-1}=(w_i|w_{i-1})=\frac{c(w_{i-1},w_i)+1}{c(w_{i-1})+V}} 
+```
+
+* 
+
   
