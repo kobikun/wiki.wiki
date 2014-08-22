@@ -254,7 +254,34 @@ For bigram
 * **최소화하는 혼잡도(Perplexity)는 확률을 최대화하는 것과 같다. **
 
 
+## 혼잡도에 대한 셰넌 게임의 직관
+* Josh goodman
+* '0,1,2,3,4,5,6,7,8,9' 숫자를 인지하는 일은 굉장히 어렵다.
+	* Perplexity 10
+* 마이크로 소프트의 이름들(30,000)개를 인식하는 것도 어렵다.
+	* Perplexity = 30,000
+* 시스템이 인식해야 한다면?
+	* ...
+* 혼잡도는 Weighted equivalent branching factor
+  * equivalent : 등가
+  * branching factor : 분기계수
+## 분기계수로서의 혼잡도
+* 문장을 임의의 숫자로 구성되어 있다고 가정하자
+* 각 숫자로 인해 P=1/10로 표현되는 모델을 따르는 이 문장의 혼잡도는?
+![sample](http://www.sciweavers.org/upload/Tex2Img_1408676468/render.png)
+```latex
+PP(W)=P(w_1 w_2 ... w_N)^{- \frac{1}{N} } 
+= (\frac{ 1^N}{10})^{-\frac{1}{N}}
+= {\frac {1}{10}}^{-1}
+= 10
+```
 
-  
+## Lower Perplexity = Better Model
+* 학습 : 38백만 단어, 테스트 : 1.5백만 단어 WSJ
+```text
+Unigram : Perplexity = 962
+Bigram : Perplexity = 170
+Trigram : Perplexity = 109
+```
 
   
