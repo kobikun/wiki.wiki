@@ -36,4 +36,76 @@ O    .
 * 본 튜토리얼의 목적은 주어진 문장(토큰의 순서열)에 청크라벨을 예상하는 모델을 CRFsuite를 이용하 빌드하는 것
 
 ## Training and testing
+* CoNLL 2000 shared task에서 배포하는 training & testing data를 사용함
+* example 디렉토리 밑에 스크립트로 가능하다.
+```text
+$ cd example
+$ wget http://www.cnts.ua.ac.be/conll2000/chunking/train.txt.gz
+$ wget http://www.cnts.ua.ac.be/conll2000/chunking/test.txt.gz
+$ less train.txt.gz
+... (snip) ...
+
+London JJ B-NP
+shares NNS I-NP
+closed VBD B-VP
+moderately RB B-ADVP
+lower JJR I-ADVP
+in IN B-PP
+thin JJ B-NP
+trading NN I-NP
+. . O
+
+At IN B-PP
+Tokyo NNP B-NP
+, , O
+the DT B-NP
+Nikkei NNP I-NP
+index NN I-NP
+of IN B-PP
+225 CD B-NP
+selected VBN I-NP
+issues NNS I-NP
+was VBD B-VP
+up IN B-ADVP
+112.16 CD B-NP
+points NNS I-NP
+to TO B-PP
+35486.38 CD B-NP
+. . O
+
+... (snip) ...
+```
+* 문장세트의 데이터 구성은 다음과 같다.
+ * 단어 열 : London, shares
+ * PoS : JJ, NNS
+ * Chunk Label : B-NP, I-NP
+ * delimiter : space
+
+## Feature(attribute) 생성
+* 학습과 테스트의 전처리 과정
+* 데이터에서 단어(아이템)의 특성을 설명하는(표현하는) 속성들을 추출함
+* CRFsuite는 내부적으로 데이터 셋안에 속성들로 부터 자질들을 생성함
+* 기계학습과정에서 가장 중요함 : 자질 설계(Feature Design)이 라벨링 정확도에 가장 큰 역할을 하기 때문
+* 여기서는 19가지 종류의 속성을 이용함
+ * w[t-2], w[t-1], w[t], w[t+1], w[t+2] : 5 unigram
+ * w[t-1]w[t], w[t]w[t+1] : 2 bigram
+ * pos[t-2], pos[t-1], pos[t], pos[t+1], pos[t+2], : 5 unigram Pos-Tag
+ * pos[t-2]|pos[t-1], pos[t-1]|pos[t], pos[t]|pos[t+1], pos[t+1]|pos[t+2], : 4 bigram Pos-Tag
+ * pos[t-2]|pos[t-1]|pos[t], pos[t-1]|pos[t]|pos[t+1], pos[t]|pos[t+1]|pos[t+2] : 3 trigram PoS Tag
+* 설명
+ * w[t], pos[t] : 현재 위치의 단어와 part-of-speech tag.
+
+```text
+        He PRP B-NP
+        reckons VBZ B-VP
+  t --> the DT B-NP
+        current JJ I-NP
+        account NN I-NP
+```
+* 속성들
+ * w[-2]=He, w[-1]=reckons, w[0]=the, w[1]=current, w[2]=account
+ * w[-1]|w[0]=reckons|the , w[0]|w[1]=the|current
+ * pos[-2]=PRP, pos[-1]=VBZ, pos[0]=DT, pos[1]=JJ, pos[2]=NN
+ * pos[-2]|pos[-1]=PRP|VBZ, pos[-1]|pos[0]=VBZ|DT, pos[0]|pos[1]=DT|JJ, pos[1]|pos[2]=JJ|NN
+ * pos[-2]|pos[-1]|pos[0]=PRP|VBZ|DT, pos[-1]|pos[0]|pos[1]=VBZ|DT|JJ, pos[0]|pos[1]|pos[2]=DT|JJ|NN
 
