@@ -147,3 +147,10 @@ os[1]|pos[2]=NN|NN|MD
 
 ... (snip) ...
 ```
+* token size
+```text
+$ zcat train.txt.gz | wc -l
+  220663
+$ wc -l train.crfsuite.txt
+  220663 train.crfsuite.txt
+```
