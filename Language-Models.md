@@ -219,7 +219,7 @@ P(<s> I want english food </s>) =
 
 ## Perplexity의 직관
 * Shannon Game
-  * 우리는 다음 단어을 얼마나 잘 예측할수 있나?
+  * 우리는 다음으로 오는 단어를 얼마나 잘 예측할수 있나?
 ```text
 I always order pizza with ceese and ___
 The 33rd President of the US was ___
