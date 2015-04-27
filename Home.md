@@ -27,3 +27,7 @@ SMT
 [[SMT #1]]
 * [[SMT #3 Probability Theory]]
 * [CMU MT Lecture](http://demo.clab.cs.cmu.edu/sp2013-11731/#syllabus)
+
+PYTHON
+===
+[[PYTHON Links]]
