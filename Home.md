@@ -31,3 +31,7 @@ SMT
 PYTHON
 ===
 [[PYTHON Links]]
+
+CPP/C
+===
+* [jsoncpp](https://github.com/open-source-parsers/jsoncpp)
