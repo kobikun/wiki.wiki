@@ -1,0 +1,6 @@
+Toolkit
+=======
+* [Moses](http://www.statmt.org/moses/)
+ * A statistical machine translation system that allows you to automatically train translation models for any language pair
+* [Cicada](http://www2.nict.go.jp/univ-com/multi_trans/cicada/)
+ * A statistical machine translation toolkit based on a semiring parsing framework.
