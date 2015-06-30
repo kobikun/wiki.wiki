@@ -20,9 +20,15 @@ SMT Decoder
 Language Model
 ==============
 * [KenLMs](https://kheafield.com/code/kenlm/)
+* [latticelm](http://www.phontron.com/latticelm/)
+* [Kylm](http://www.phontron.com/kylm/)
+ * Kyoto Language Modeling Toolkit 
 
 Language Analyzer
 =================
+* [KyTea](http://www.phontron.com/kytea/)
+ * Kyoto Text Analysis Toolkit
+ * analyze text for Japanese, Chinese
 
 Corpus
 ======
