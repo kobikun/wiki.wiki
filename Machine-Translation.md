@@ -5,7 +5,13 @@ SMT Toolkit
 * [Cicada](http://www2.nict.go.jp/univ-com/multi_trans/cicada/)
  * A statistical machine translation toolkit based on a semiring parsing framework.
 * [cdec](https://github.com/redpony/cdec)
-
+* [travatar](http://www.phontron.com/travatar/)
+ * tree-to-string statistical machine translation system
+* [pialign](http://www.phontron.com/pialign/)
+ * Phrasal ITG Aligner
+ * package that aloows to create phrase table and word alignments.
+* [lader](http://www.phontron.com/lader/)
+ * Latent Derivation Reorder
 SMT Decoder
 ===========
 * (https://kheafield.com/code/search/)
