@@ -6,9 +6,7 @@ SMT Toolkit
  * A statistical machine translation toolkit based on a semiring parsing framework.
 * [cdec](https://github.com/redpony/cdec)
  * [cdec-decoder](http://www.cdec-decoder.org/)
-
-`cdec is a decoder, aligner, and learning framework for MST and similar structured prediction models`
-
+ * cdec is a decoder, aligner, and learning framework for MST and similar structured prediction models
 * [travatar](http://www.phontron.com/travatar/)
  * tree-to-string statistical machine translation system
 * [pialign](http://www.phontron.com/pialign/)
