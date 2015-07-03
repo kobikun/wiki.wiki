@@ -34,3 +34,11 @@ Language Analyzer
 
 Corpus
 ======
+
+Sentence Aligner
+================
+* [champollion](http://champollion.sourceforge.net/)
+* [Bilingual Sentence Aligner](http://research.microsoft.com/en-us/downloads/aafd5dcf-4dcc-49b2-8a22-f7055113e656/)
+* [GMA](http://nlp.cs.nyu.edu/GMA/)
+* [hunalign](http://mokk.bme.hu/resources/hunalign/)
+
