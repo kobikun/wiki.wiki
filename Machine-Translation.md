@@ -14,6 +14,7 @@ SMT Toolkit
  * package that aloows to create phrase table and word alignments.
 * [lader](http://www.phontron.com/lader/)
  * Latent Derivation Reorder
+
 SMT Decoder
 ===========
 * (https://kheafield.com/code/search/)
@@ -22,6 +23,8 @@ SMT Decoder
  * a beam search decoder for phrase-based statistical machine translation models
 * [Docent](https://github.com/chardmeier/docent/wiki)
  * Document-Level Local Search Decoder for Phrase-Based SMT
+* [Kriya](https://github.com/sfu-natlang/Kriya)
+ * Hierarchical phrase-based machine translation system
 
 Language Model
 ==============
