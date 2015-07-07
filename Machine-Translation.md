@@ -18,6 +18,10 @@ SMT Decoder
 ===========
 * (https://kheafield.com/code/search/)
  * made by kenLM's developer
+* [Pharaoh](http://www.isi.edu/licensed-sw/pharaoh/)
+ * a beam search decoder for phrase-based statistical machine translation models
+* [Docent](https://github.com/chardmeier/docent/wiki)
+ * Document-Level Local Search Decoder for Phrase-Based SMT
 
 Language Model
 ==============
