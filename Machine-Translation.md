@@ -49,3 +49,8 @@ Sentence Aligner
 * [GMA](http://nlp.cs.nyu.edu/GMA/)
 * [hunalign](http://mokk.bme.hu/resources/hunalign/)
 
+
+Word Embeddings
+===============
+* [bibowa](https://github.com/gouwsmeister/bilbowa/tree/master)
+ * Fast Bilingual Distributed Representations without Word Alignments
