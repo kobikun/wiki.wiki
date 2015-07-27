@@ -26,6 +26,12 @@ SMT Decoder
 * [Kriya](https://github.com/sfu-natlang/Kriya)
  * Hierarchical phrase-based machine translation system
 
+Alignment
+=========
+* [giza++]
+* [mgiza] (https://github.com/moses-smt/mgiza)
+* [Fastalign](https://github.com/clab/fast_align/blob/master/README.md)
+
 Language Model
 ==============
 * [KenLMs](https://kheafield.com/code/kenlm/)
