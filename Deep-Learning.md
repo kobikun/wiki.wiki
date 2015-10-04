@@ -1,4 +1,4 @@
-## Neural Network
+## Neural Networks
 * [Neural Networks, Manifolds, and Topology](http://colah.github.io/posts/2014-03-NN-Manifolds-Topology/)
 
 ## RNN
