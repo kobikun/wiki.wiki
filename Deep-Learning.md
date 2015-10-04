@@ -8,6 +8,10 @@
 * [Understanding LSTM Networks](http://colah.github.io/posts/2015-08-Understanding-LSTMs/)
 * [Deep Learning, NLP, and Representations](http://colah.github.io/posts/2014-07-NLP-RNNs-Representations/)
 
+## Lectures
+* [NLP and Deep Learning 1: Human Language & Word Vectors](http://videolectures.net/deeplearning2015_manning_language_vectors/)
+** by Christopher Manning
+
 ## Codes
 * [MemNN](https://github.com/facebook/MemNN)
  * Implementaion of Memory Networks from facebook.
