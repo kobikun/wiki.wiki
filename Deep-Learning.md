@@ -10,7 +10,8 @@
 
 ## Lectures
 * [NLP and Deep Learning 1: Human Language & Word Vectors](http://videolectures.net/deeplearning2015_manning_language_vectors/)
-** by Christopher Manning
+ * by Christopher Manning
+* [Deep Learning Summer School, Montreal 2015](http://videolectures.net/deeplearning2015_montreal/)
 
 ## Codes
 * [MemNN](https://github.com/facebook/MemNN)
