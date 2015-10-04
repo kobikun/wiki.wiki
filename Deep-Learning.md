@@ -5,3 +5,8 @@
 
 * [Understanding LSTM Networks](http://colah.github.io/posts/2015-08-Understanding-LSTMs/)
 * [Deep Learning, NLP, and Representations](http://colah.github.io/posts/2014-07-NLP-RNNs-Representations/)
+
+## Codes
+* [MemNN](https://github.com/facebook/MemNN)
+ * Implementaion of Memory Networks from facebook.
+
