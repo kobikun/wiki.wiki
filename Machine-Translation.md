@@ -60,3 +60,7 @@ Word Embeddings
 ===============
 * [bibowa](https://github.com/gouwsmeister/bilbowa/tree/master)
  * Fast Bilingual Distributed Representations without Word Alignments
+
+Training
+========
+* [toyMT](http://lotus.kuee.kyoto-u.ac.jp/~john/toymt.html) by kyotoEBMT
