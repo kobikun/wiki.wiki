@@ -1,6 +1,6 @@
 kobikun's wiki-wiki
 
-Pick Links
+Picky Links
 ==============
 ### Linux 
 * Docker
@@ -36,6 +36,7 @@ PYTHON
 CPP/C
 ===
 * [jsoncpp](https://github.com/open-source-parsers/jsoncpp)
+* [Mordern C++](https://github.com/utilForever/ModernCpp/blob/master/README.md)
 
 Deep Learning
 =============
