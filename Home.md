@@ -28,7 +28,7 @@ SMT
 * [[SMT #3 Probability Theory]]
 * [CMU MT Lecture](http://demo.clab.cs.cmu.edu/sp2013-11731/#syllabus)
 * [[Machine Translation]]
-
+[NMT Study : GRU & LSTM for Machine Translation](http://nbviewer.ipython.org/github/kobikun/study/blob/master/babelpish/GRU_LSTM_for_machine_translation/GRU%20%26%20LSTM%20for%20machine%20translations.ipynb)
 PYTHON
 ===
 [[PYTHON Links]]
