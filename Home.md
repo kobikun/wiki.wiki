@@ -32,6 +32,7 @@ SMT
 [NMT Study : GRU & LSTM for Machine Translation](http://nbviewer.ipython.org/github/kobikun/study/blob/master/babelpish/GRU_LSTM_for_machine_translation/GRU%20%26%20LSTM%20for%20machine%20translations.ipynb)
 
 * [[Syntactic Parsing]]
+ * [[BitPar - German Parser]]
 PYTHON
 ===
 [[PYTHON Links]]
