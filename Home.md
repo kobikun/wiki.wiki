@@ -33,7 +33,7 @@ SMT
 
 * [[Syntactic Parsing]]
  * [[BitPar - German Parser]]
-
+* [[Corpus Informations]]
 
 PYTHON
 ===
