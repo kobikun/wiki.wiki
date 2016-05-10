@@ -8,4 +8,5 @@
 # Corpus Informaiton Sites
 * Japanese Parallel Data - Graham Neubig : http://www.phontron.com/japanese-translation-data.php
 * http://www.semtracks.org/web/index.php?id=Corpora%20Directory
-
+* https://www.uow.edu.au/~dlee/corpora2.htm
+* http://www.statmt.org/moses/?n=Moses.LinksToCorpora
