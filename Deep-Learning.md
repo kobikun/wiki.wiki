@@ -8,6 +8,8 @@
 * [컨볼루셔널 뉴럴넷 (Convolutional Neural Network)](http://t-robotics.blogspot.kr/2016/05/convolutional-neural-network_31.html?m=1) : Korean
 
 ## RNN
+
+* [Awesome-RNN](https://github.com/kjw0612/awesome-rnn)
 * [Recurrent Neural Networks Tutorial, Part 1 – Introduction to RNNs](http://www.wildml.com/2015/09/recurrent-neural-networks-tutorial-part-1-introduction-to-rnns/) [(KOR)](http://aikorea.org/blog/rnn-tutorial-1/)
 * [Recurrent Neural Networks Tutorial, Part 2 – Implementing a RNN with Python, Numpy and Theano](http://www.wildml.com/2015/09/recurrent-neural-networks-tutorial-part-2-implementing-a-language-model-rnn-with-python-numpy-and-theano/) [(KOR)](http://aikorea.org/blog/rnn-tutorial-2/)
 
