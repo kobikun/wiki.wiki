@@ -1,6 +1,7 @@
 
 ## Modeling 
 * [Learning Phrase Representations using RNN Encoder-Decoder for Statistical Machine Translation](http://arxiv.org/abs/1406.1078)
+ * Kyunghyun Cho, Bart van Merrienboer, Caglar Gulcehre, Dzmitry Bahdanau, Fethi Bougares, Holger Schwenk, Yoshua Bengio
 * [Effective Approaches to Attention-based Neural Machine Translation](https://arxiv.org/abs/1508.04025)
  * Minh-Thang Luong, Hieu Pham, Christopher D. Manning
 
