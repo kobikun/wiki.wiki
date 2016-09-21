@@ -1,6 +1,7 @@
 
 ## Modeling 
-* Effective Approaches to Attention-based Neural Machine Translation [arxiv](https://arxiv.org/abs/1508.04025)
+* [Learning Phrase Representations using RNN Encoder-Decoder for Statistical Machine Translation](http://arxiv.org/abs/1406.1078)
+* [Effective Approaches to Attention-based Neural Machine Translation](https://arxiv.org/abs/1508.04025)
  * Minh-Thang Luong, Hieu Pham, Christopher D. Manning
 
 ## Improving Model size & speed
