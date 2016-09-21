@@ -1,0 +1,7 @@
+
+## Improving Model size & speed
+* NMT Pruning : [Compression of Neural Machine Translation Models via Pruning](https://arxiv.org/abs/1606.09274)
+** 신경망 네트웍을 가지치기해서 NMT(RNN) 모델 사이즈를 줄임
+* Neural Network Pruning : [Learning both Weights and Connections for Efficient Neural Networks](https://arxiv.org/abs/1506.02626)
+** 위 논문에서 이 논문의 Pruning 방법을 참고함
+
