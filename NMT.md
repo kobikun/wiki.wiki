@@ -1,3 +1,4 @@
+This page is for Neural Machine Translation (NMT) Research-related.
 
 ## Modeling 
 * [Learning Phrase Representations using RNN Encoder-Decoder for Statistical Machine Translation](http://arxiv.org/abs/1406.1078)
