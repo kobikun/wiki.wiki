@@ -1,4 +1,6 @@
 This page is for Neural Machine Translation (NMT) Research-related.
+## Tutorial
+* [MTMA16-Neural Machine Translation](http://statmt.org/mtma16/uploads/mtma16-neural.pdf)
 
 ## Modeling 
 * [Learning Phrase Representations using RNN Encoder-Decoder for Statistical Machine Translation](http://arxiv.org/abs/1406.1078)
