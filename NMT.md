@@ -16,3 +16,6 @@ This page is for Neural Machine Translation (NMT) Research-related.
 * Neural Network Pruning : [Learning both Weights and Connections for Efficient Neural Networks](https://arxiv.org/abs/1506.02626)
 ** 위 논문에서 이 논문의 Pruning 방법을 참고함
 
+* [NMT-Tips](https://github.com/neubig/nmt-tips) 
+** There is tips for speeding up and improving quality on NMT.
+
