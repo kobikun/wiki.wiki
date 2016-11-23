@@ -18,7 +18,7 @@
 # Consituency & Dependency
 ## Constituency
 * 구성, 구조
-* 단일 단위를 갖는 단어의 그룹 : 구(Phrases)
+* 단일 단위를 갖는 단어의 그룹 : 구(Phrase)
 
 > 예) John loves Mary <br/>
 > 동사 loves와  명사 Mary는 동사구(Verb phrase)를 구성한다.<br/>
@@ -45,11 +45,11 @@
 * Relocations
 
 ## Context-Free Grammars(CFG)
-* Phrase-Structure Grammar(구구조문법)
-* Backus-Naur Form(BNF) (BN기법)
+* Phrase-Structure Grammar(구구조 문법)
+* Backus-Naur Form(BNF) 
 * production 규칙 집합의 구성
  * NP -> Det Nominal
- * NP -> ProperNoun
+ * NP -> Proper Noun
  * Nominal -> Noun|Nominal Noun
  * Det -> a | an | the
  * ProperNoun -> I|you|he|she|it|they|...
