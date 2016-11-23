@@ -10,12 +10,12 @@
  * 기계번역, 요약, 질의응답(QA), ..
  * NLP 코어 기술 중 하나
 * Types
- * Consituency Parsing
+ * Constituency Parsing
  * Dependency Parsing
 
 ![images](https://lee6boy.files.wordpress.com/2013/06/parsing-dependency-parsing-graph-based-parsingec9db4-ebad94eab080-002.png)
 
-# Consituency & Dependency
+# Constituency & Dependency
 ## Constituency
 * 구성, 구조
 * 단일 단위를 갖는 단어의 그룹 : 구(Phrase)
@@ -39,7 +39,7 @@
 
 # Constituency Parsing
 ## Evidences
-* Subsittution 
+* Substitution 
 * Construction
 * Ordering
 * Relocations
