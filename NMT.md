@@ -4,7 +4,7 @@ This page is for Neural Machine Translation (NMT) Research-related.
  * Havard NLP and Systran
  * by Torch
 
-* [NMT by Thang Luong](https://github.com/lmthang/nmt.matlab]
+* [NMT by Thang Luong](https://github.com/lmthang/nmt.matlab)
  * Thang Luong(Stanford)
  * Matlab
 
