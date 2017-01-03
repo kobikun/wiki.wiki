@@ -12,6 +12,13 @@ This page is for Neural Machine Translation (NMT) Research-related.
  * Tensorflow
  * Python
 
+* [lamtram: A toolkit for language and translation modeling using neural networks](https://github.com/neubig/lamtram)
+ * Graham Neubig
+
+* [nematus](https://github.com/rsennrich/nematus)
+ * senrich
+ * based on the dl4mt-tutorial by Kyunghyun Cho
+ * python theano
 ## Tutorial
 * [MTMA16-Neural Machine Translation](http://statmt.org/mtma16/uploads/mtma16-neural.pdf)
 
