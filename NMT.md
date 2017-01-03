@@ -4,6 +4,13 @@ This page is for Neural Machine Translation (NMT) Research-related.
  * Havard NLP and Systran
  * by Torch
 
+* [NMT by Thang Luong]https://github.com/lmthang/nmt.matlab]
+ * Thang Luong(Stanford)
+ * Matlab
+
+* [Seq2Seq Tensorflow](https://www.tensorflow.org/tutorials/seq2seq/)
+ * Tensorflow
+ * Python
 
 ## Tutorial
 * [MTMA16-Neural Machine Translation](http://statmt.org/mtma16/uploads/mtma16-neural.pdf)
