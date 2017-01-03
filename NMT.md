@@ -34,5 +34,9 @@ This page is for Neural Machine Translation (NMT) Research-related.
 * [NMT-Tips](https://github.com/neubig/nmt-tips) 
  * There is tips for speeding up and improving quality on NMT.
 
+## MT Workshop
+* [WAT](http://orchid.kuee.kyoto-u.ac.jp/WAT/)
+ * Workshop for Asian Translation
+
 ## my slides
 * [GNMT로 알아보는 신경망 기반 기계번역, Description for Neural Machine Translation based on GNMT](http://www.slideshare.net/ByeongilKo/gnmt-69817390)
