@@ -1,4 +1,10 @@
 This page is for Neural Machine Translation (NMT) Research-related.
+## codes
+* [OpenNMT](http://opennmt.net/) 
+ * Havard NLP and Systran
+ * by Torch
+
+
 ## Tutorial
 * [MTMA16-Neural Machine Translation](http://statmt.org/mtma16/uploads/mtma16-neural.pdf)
 
@@ -20,3 +26,6 @@ This page is for Neural Machine Translation (NMT) Research-related.
 
 * [NMT-Tips](https://github.com/neubig/nmt-tips) 
  * There is tips for speeding up and improving quality on NMT.
+
+## my slides
+* [GNMT로 알아보는 신경망 기반 기계번역, Description for Neural Machine Translation based on GNMT](http://www.slideshare.net/ByeongilKo/gnmt-69817390)
