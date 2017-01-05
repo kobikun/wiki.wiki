@@ -37,7 +37,7 @@ SMT
  * [[BitPar - German Parser]]
 * [[Corpus Informations]]
 
-[[NMT]]
+[NMT](https://github.com/kobikun/wiki/blob/master/NMT.md)
 ===
 
 PYTHON
