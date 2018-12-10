@@ -56,3 +56,7 @@ Deep Learning
 ChatBot
 =======
 [ChatBot.md](https://github.com/kobikun/wiki/blob/master/ChatBot.md)
+
+Database(Key value)
+===================
+* [LMDB by index](https://github.com/dsindex/blog/wiki/%5Bpython%5D-LMDB#test-in-c-with-map_privatemap_populate)
