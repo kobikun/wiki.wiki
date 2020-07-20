@@ -9,3 +9,7 @@
   * 더 나은 성능으로 더 많은 백엔드에서 텐서 연산을 자동으로 생성하고 최적화하는 인프라이다.
 
 ![tvm stack](https://tvm.apache.org/images/main/tvm-stack.png)
+
+* TVM은 2가지 레벨의 최적화를 제공한다.
+  * high level operator fusion, layout transformation, 메모리 관리와 같은 작업을 수행하는데 그래프 계산 최적화를 제공
+  * 그리고나서, 텐서 연산자를 최적화하는 tensor operator 최적화와 code generation layer 수행 
